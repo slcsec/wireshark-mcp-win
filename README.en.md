@@ -130,4 +130,4 @@ wireshark-mcp-win/
 
 ---
 
-*This project was built entirely by [opencode](https://opencode.ai) + DeepSeek-v4-Pro-0813.
+*This project was built entirely by OpenCode + DeepSeek-V4-Pro-0813

@@ -130,4 +130,4 @@ wireshark-mcp-win/
 
 ---
 
-*该项目完全由 [opencode](https://opencode.ai) + DeepSeek-v4-Pro-0813 完成。
+*该项目全程由 OpenCode + DeepSeek-V4-Pro-0813 完成

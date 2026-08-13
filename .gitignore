@@ -1,0 +1,9 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 抓包与导出产物（sample_http.pcapng 为测试样本，保留）
+captures/*.pcapng
+!captures/sample_http.pcapng
+captures/exports/
